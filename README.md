@@ -23,7 +23,7 @@ Completed the first 4 questions assigned during the training.
 
 **Status:** Completed ✅
 
-Completed the next 4 questions assigned during the training.
+Completed the next 4 Java programming questions assigned during the training.
 
 | **No.** | **Problem Name** |
 | ------- | ---------------- |
@@ -33,6 +33,22 @@ Completed the next 4 questions assigned during the training.
 | 4 | Warehouse Four Corner Overlap Rectangle Checker |
 
 **Total Questions Completed:** 4
+
+### Day 3 – Java Programming
+
+**Status:** Completed ✅
+
+Completed the next 5 Java programming questions assigned during the training.
+
+| **No.** | **Problem Name** |
+| ------- | ---------------- |
+| 1 | Combined Access Rights Checker |
+| 2 | Smart Thermostat Seasonal Energy Mode Selector |
+| 3 | University Ending Score Honors Standing Converter |
+| 4 | Water Supply Meter Tiered Commercial Bill |
+| 5 | Exact Change Coin & Note Minimum Breakdown |
+
+**Total Questions Completed:** 5
 
 ## 📂 Repository Structure
 
@@ -45,21 +61,29 @@ BridgeLabz-CG-Traning/
 │   ├── Clock_Angle_Between_Hour_and_Minute_Hands.java
 │   └── Freight_Cargo_MultiZone_Distance_and_Hazard_Tariff.java
 │
-└── Day-2/
-    ├── Hotel_Room_Tariff_Calculator.java
-    ├── Quadratic_EquationRoots_Nature_And_ValueFinder.java
-    ├── Three_Factor_Loan_Approval_Risk_Tier_Screener.java
-    └── Warehouse_Four_Corner_Overlap_Rectangle_Checker.java
+├── Day-2/
+│   ├── Hotel_Room_Tariff_Calculator.java
+│   ├── Quadratic_EquationRoots_Nature_And_ValueFinder.java
+│   ├── Three_Factor_Loan_Approval_Risk_Tier_Screener.java
+│   └── Warehouse_Four_Corner_Overlap_Rectangle_Checker.java
+│
+└── Day-3/
+    ├── Combined_Access_Rights_Checker.java
+    ├── Smart_Thermostat_Seasonal_Energy_Mode_Selector.java
+    ├── University_Ending_Score_Honors_Standing_Converter.java
+    ├── Water_Supply_Meter_Tiered_Commercial_Bill.java
+    └── Exact_Change_Coin_Note_Minimum_Breakdown.java
 ```
 
 ## 📈 Training Progress
 
 | **Day** | **Questions Completed** | **Status** |
 | ------- | ----------------------- | ---------- |
-| Day 1   | 4                       | ✅ Completed |
-| Day 2   | 4                       | ✅ Completed |
-| **Total** | **8**                 | **✅ Completed** |
+| Day 1 | 4 | ✅ Completed |
+| Day 2 | 4 | ✅ Completed |
+| Day 3 | 5 | ✅ Completed |
+| **Total** | **13** | **✅ Completed** |
 
 ---
 
-*This repository will be updated with upcoming training assignments and daily progress.*
+*This repository will be updated with upcoming training assignments and daily progress.* 🚀
