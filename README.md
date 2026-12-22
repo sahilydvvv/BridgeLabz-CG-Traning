@@ -50,6 +50,19 @@ Completed the next 5 Java programming questions assigned during the training.
 
 **Total Questions Completed:** 5
 
+### Day 4 – Java Programming
+
+**Status:** Completed ✅
+
+Completed the next 2 Java programming questions assigned during the training.
+
+| **No.** | **Problem Name** |
+| ------- | ---------------- |
+| 1 | Train Arrival 24-Hour Time Addition With Day Wrap |
+| 2 | Parcel Delivery Priority Lane Score Assigner |
+
+**Total Questions Completed:** 2
+
 ## 📂 Repository Structure
 
 ```text
@@ -67,12 +80,16 @@ BridgeLabz-CG-Traning/
 │   ├── Three_Factor_Loan_Approval_Risk_Tier_Screener.java
 │   └── Warehouse_Four_Corner_Overlap_Rectangle_Checker.java
 │
-└── Day-3/
-    ├── Combined_Access_Rights_Checker.java
-    ├── Smart_Thermostat_Seasonal_Energy_Mode_Selector.java
-    ├── University_Ending_Score_Honors_Standing_Converter.java
-    ├── Water_Supply_Meter_Tiered_Commercial_Bill.java
-    └── Exact_Change_Coin_Note_Minimum_Breakdown.java
+├── Day-3/
+│   ├── Combined_Access_Rights_Checker.java
+│   ├── Smart_Thermostat_Seasonal_Energy_Mode_Selector.java
+│   ├── University_Ending_Score_Honors_Standing_Converter.java
+│   ├── Water_Supply_Meter_Tiered_Commercial_Bill.java
+│   └── Exact_Change_Coin_Note_Minimum_Breakdown.java
+│
+└── Day-4/
+    ├── Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java
+    └── Parcel_Delivery_Priority_Lane_Score_Assigner.java
 ```
 
 ## 📈 Training Progress
@@ -82,7 +99,8 @@ BridgeLabz-CG-Traning/
 | Day 1 | 4 | ✅ Completed |
 | Day 2 | 4 | ✅ Completed |
 | Day 3 | 5 | ✅ Completed |
-| **Total** | **13** | **✅ Completed** |
+| Day 4 | 2 | ✅ Completed |
+| **Total** | **15** | **✅ Completed** |
 
 ---
 
