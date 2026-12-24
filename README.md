@@ -63,6 +63,30 @@ Completed the next 2 Java programming questions assigned during the training.
 
 **Total Questions Completed:** 2
 
+### Day 5 – Java Programming
+
+**Status:** Completed ✅
+
+Completed 3 Java programming questions focused on 2D arrays, matrix traversal, and matrix operations.
+
+| **No.** | **Problem Name** |
+| ------- | ---------------- |
+| 1 | Grid 90 Degree Clockwise Floor Plan Rotator |
+| 2 | Spiral Clockwise 3x3 Warehouse Shelf Walk |
+| 3 | Terrain Map Saddle Point Lookout Spotter |
+
+**Total Questions Completed:** 3
+
+### Day 6 – Java Programming
+
+**Status:** In Progress 🔄
+
+| **No.** | **Problem Name** |
+| ------- | ---------------- |
+| 1 | Number Triangle Pascal Rows Builder (5 Rows) |
+
+**Total Questions Completed So Far:** 1
+
 ## 📂 Repository Structure
 
 ```text
@@ -87,9 +111,17 @@ BridgeLabz-CG-Traning/
 │   ├── Water_Supply_Meter_Tiered_Commercial_Bill.java
 │   └── Exact_Change_Coin_Note_Minimum_Breakdown.java
 │
-└── Day-4/
-    ├── Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java
-    └── Parcel_Delivery_Priority_Lane_Score_Assigner.java
+├── Day-4/
+│   ├── Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap.java
+│   └── Parcel_Delivery_Priority_Lane_Score_Assigner.java
+│
+├── Day-5/
+│   ├── Grid_90_Degree_Clockwise_Floor_Plan_Rotator.java
+│   ├── Spiral_Clockwise_3_3_Warehouse_Shelf_Walk.java
+│   └── Terrain_Map_Saddle_Point_Lookout_Spotter.java
+│
+└── Day-6/
+    └── Number_Triangle_Pascal_Rows_Builder.java
 ```
 
 ## 📈 Training Progress
@@ -100,7 +132,9 @@ BridgeLabz-CG-Traning/
 | Day 2 | 4 | ✅ Completed |
 | Day 3 | 5 | ✅ Completed |
 | Day 4 | 2 | ✅ Completed |
-| **Total** | **15** | **✅ Completed** |
+| Day 5 | 3 | ✅ Completed |
+| Day 6 | 1 | 🔄 In Progress |
+| **Total** | **18** | **Ongoing** |
 
 ---
 
