@@ -79,13 +79,34 @@ Completed 3 Java programming questions focused on 2D arrays, matrix traversal, a
 
 ### Day 6 – Java Programming
 
-**Status:** In Progress 🔄
+**Status:** Completed ✅
+
+Completed 4 Java programming questions focused on number patterns, 2D arrays, array traversal, and maximum profit calculation.
 
 | **No.** | **Problem Name** |
 | ------- | ---------------- |
 | 1 | Number Triangle Pascal Rows Builder (5 Rows) |
+| 2 | Grid Row Zero Cleaner |
+| 3 | Daily Profit Best Unbroken Streak Total |
+| 4 | Stock Price Single Buy-Then-Sell Best Profit |
 
-**Total Questions Completed So Far:** 1
+**Total Questions Completed:** 4
+
+### Day 7 – Java Programming
+
+**Status:** Pending ⏳
+
+Added the problem statements for the upcoming Java assignments. Implementation is pending.
+
+| **No.** | **Problem Name** | **Status** |
+| ------- | ---------------- | ---------- |
+| 1 | Bank Deposit Batch Multi Rule Filter With Early Abort | ⏳ Pending |
+| 2 | Hollow Symmetrical Diamond Star Frame Printer | ⏳ Pending |
+| 3 | Number Factorization Prime Building Blocks | ⏳ Pending |
+| 4 | Number Line Longest Consecutive Run Spotter | ⏳ Pending |
+
+**Total Questions Completed:** 0  
+**Total Questions Assigned:** 4
 
 ## 📂 Repository Structure
 
@@ -120,8 +141,17 @@ BridgeLabz-CG-Traning/
 │   ├── Spiral_Clockwise_3_3_Warehouse_Shelf_Walk.java
 │   └── Terrain_Map_Saddle_Point_Lookout_Spotter.java
 │
-└── Day-6/
-    └── Number_Triangle_Pascal_Rows_Builder.java
+├── Day-6/
+│   ├── Number_Triangle_Pascal_Rows_Builder.java
+│   ├── Grid_Row_Zero_Cleaner.java
+│   ├── Daily_Profit_Best_Unbroken_Streak_Total.java
+│   └── Stock_Price_Single_Buy_Then_Sell_Best_Profit.java
+│
+└── Day-7/
+    ├── Bank_Deposit_Batch_Multi_Rule_Filter_With_Early_Abort.java
+    ├── Hollow_Symmetrical_Diamond_Star_Frame_Printer.java
+    ├── Number_Factorization_Prime_Building_Blocks.java
+    └── Number_Line_Longest_Consecutive_Run_Spotter.java
 ```
 
 ## 📈 Training Progress
@@ -133,8 +163,9 @@ BridgeLabz-CG-Traning/
 | Day 3 | 5 | ✅ Completed |
 | Day 4 | 2 | ✅ Completed |
 | Day 5 | 3 | ✅ Completed |
-| Day 6 | 1 | 🔄 In Progress |
-| **Total** | **18** | **Ongoing** |
+| Day 6 | 4 | ✅ Completed |
+| Day 7 | 0 | ⏳ Pending |
+| **Total** | **22** | **Ongoing** |
 
 ---
 
