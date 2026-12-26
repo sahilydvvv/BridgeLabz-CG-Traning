@@ -13,6 +13,7 @@
 import java.util.Scanner;
 public class Daily_Profit_Best_Unbroken_Streak_Total {
     public static void main(String[] args) {
+        // kadane's algorithm to find the maximum sum of a contiguous subarray
         Scanner sc = new Scanner(System.in);
         // Read the number of days
         System.out.print("Enter number of days: ");
@@ -29,13 +30,26 @@ public class Daily_Profit_Best_Unbroken_Streak_Total {
             profit[i] = sc.nextInt();
         }
         // Start both sums with the first day's value
-        int currentSum = profit[0];
-        int maxSum = profit[0];
-        for (int i= 1;i < n;i++){
-            // Extend the current streak or restart from today
-            currentSum = Math.max(profit[i], currentSum + profit[i]);
-            // Save the best streak total found so far
-            maxSum = Math.max(maxSum,currentSum);
+        // int currentSum = profit[0];
+        // int maxSum = profit[0];
+        // for (int i= 1;i < n;i++){
+        //     // Extend the current streak or restart from today
+        //     currentSum = Math.max(profit[i], currentSum + profit[i]);
+        //     // Save the best streak total found so far
+        //     maxSum = Math.max(maxSum,currentSum);
+        // }
+
+        // this is the other way to implement kadane's algorithm
+        int currentSum = 0;
+        int maxSum = Integer.MIN_VALUE;
+
+        for (int i = 0; i < n; i++) {
+            currentSum += profit[i];
+            maxSum = Math.max(maxSum, currentSum);
+
+            if (currentSum < 0) {
+                currentSum = 0;
+            }
         }
         System.out.println("Best Unbroken Streak Total: " + maxSum);
         sc.close();
