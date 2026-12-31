@@ -94,19 +94,18 @@ Completed 4 Java programming questions focused on number patterns, 2D arrays, ar
 
 ### Day 7 – Java Programming
 
-**Status:** Pending ⏳
+**Status:** completed ✅
 
-Added the problem statements for the upcoming Java assignments. Implementation is pending.
+Added all 4 Java programming assignment files to the Day 7 directory.
 
-| **No.** | **Problem Name** | **Status** |
-| ------- | ---------------- | ---------- |
-| 1 | Bank Deposit Batch Multi Rule Filter With Early Abort | ⏳ Pending |
-| 2 | Hollow Symmetrical Diamond Star Frame Printer | ⏳ Pending |
-| 3 | Number Factorization Prime Building Blocks | ⏳ Pending |
-| 4 | Number Line Longest Consecutive Run Spotter | ⏳ Pending |
+| **No.** | **Problem Name** |
+| ------- | ---------------- |
+| 1 | Bank Deposit Batch Multi Rule Filter With Early Abort |
+| 2 | Hollow Symmetrical Diamond Star Frame Printer |
+| 3 | Number Factorization Prime Building Blocks Printer |
+| 4 | Number Line Longest Consecutive Run Spotter |
 
-**Total Questions Completed:** 0  
-**Total Questions Assigned:** 4
+**Total Questions Completed:** 4  
 
 ## 📂 Repository Structure
 
@@ -150,7 +149,7 @@ BridgeLabz-CG-Traning/
 └── Day-7/
     ├── Bank_Deposit_Batch_Multi_Rule_Filter_With_Early_Abort.java
     ├── Hollow_Symmetrical_Diamond_Star_Frame_Printer.java
-    ├── Number_Factorization_Prime_Building_Blocks.java
+    ├── Number_Factorization_Prime_Building_Blocks_Printer.java
     └── Number_Line_Longest_Consecutive_Run_Spotter.java
 ```
 
@@ -164,8 +163,8 @@ BridgeLabz-CG-Traning/
 | Day 4 | 2 | ✅ Completed |
 | Day 5 | 3 | ✅ Completed |
 | Day 6 | 4 | ✅ Completed |
-| Day 7 | 0 | ⏳ Pending |
-| **Total** | **22** | **Ongoing** |
+| Day 7 | 4 | ✅ completed |
+| **Total** | **22** | **completed** |
 
 ---
 
